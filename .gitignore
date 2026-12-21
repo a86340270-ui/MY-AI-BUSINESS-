@@ -1,0 +1,8 @@
+.env
+
+old-backups/
+
+__pycache__/
+*.py[cod]
+*.backup*
+*.bak

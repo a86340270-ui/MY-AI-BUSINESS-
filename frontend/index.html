@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090713">
+<title>MY AI — Your AI Platform</title>
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+
+<header>
+  <div class="logo">✦ MY <span>AI</span></div>
+  <div class="menu">MY AI BUSINESS</div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="tag">✦ YOUR PERSONAL AI PLATFORM</div>
+    <h1>Future Starts <span>Here.</span></h1>
+    <p>Your AI. Your Tools. Your World.</p>
+
+    <div class="search">
+      <input id="prompt" placeholder="अपना सवाल लिखें या बोलें..." lang="hi">
+      <button id="send">➤</button>
+    </div>
+
+    <div class="voice-controls">
+      <button id="mic" type="button">🎙️ बोलकर पूछें</button>
+      <button id="speak" type="button">🔊 आवाज़ चालू</button>
+      <button id="stopVoice" type="button">⏹️ रोकें</button>
+    </div>
+
+    <p id="voiceStatus">आपकी आवाज़ का इंतज़ार है।</p>
+    <div id="response">आपका MY AI तैयार है।</div>
+  </section>
+
+  <section class="tools">
+    <h2>Explore AI Tools</h2>
+    <div class="grid">
+      <div class="tool">✦<span class="free-badge">FREE</span><h3>AI Chat</h3><p>Smart AI Assistant</p></div>
+      <div class="tool" id="writerCard" role="button" tabindex="0">✎<span class="free-badge">FREE</span><h3>AI Writer</h3><p>Writing Assistant</p><span>OPEN STUDIO →</span></div>
+      <div class="tool" id="translatorCard" role="button" tabindex="0">文<span class="free-badge">FREE</span><h3>Translator</h3><p>Language Assistant</p><span>OPEN TRANSLATOR →</span></div>
+      <div class="tool" id="businessCard" role="button" tabindex="0">◈<span class="free-badge">FREE</span><h3>Business AI</h3><p>Business Ideas</p></div>
+    </div>
+  </section>
+
+
+<section id="translatorStudio" class="writer-studio" hidden>
+  <button id="translatorBack" class="writer-back">← वापस MY AI पर</button>
+  <div class="writer-tag">✦ MY AI LANGUAGE SYSTEM</div>
+  <h1>AI <span>Translator.</span></h1>
+  <p class="writer-subtitle">हर भाषा अब आसान।</p>
+
+  <div class="writer-panel">
+    <label for="translatorDirection">भाषा चुनें</label>
+    <select id="translatorDirection">
+      <option value="English">हिंदी से अंग्रेज़ी</option>
+      <option value="Hindi">अंग्रेज़ी से हिंदी</option>
+    </select>
+
+    <label for="translatorInput">अपना वाक्य लिखें</label>
+    <textarea id="translatorInput" rows="5" placeholder="यहाँ अपना वाक्य लिखें..."></textarea>
+
+    <button id="translatorGenerate" class="writer-generate">✦ अनुवाद करें</button>
+    <p id="translatorStatus">आपका Translator तैयार है।</p>
+    <div id="translatorOutput" class="writer-output">अनुवाद यहाँ दिखाई देगा।</div>
+    <button id="translatorSpeak" class="writer-copy">🔊 अनुवाद सुनें</button>
+    <button id="translatorStop" class="writer-copy">⏹️ आवाज़ रोकें</button>
+    <button id="translatorCopy" class="writer-copy">▣ अनुवाद कॉपी करें</button>
+  </div>
+</section>
+
+
+<section id="businessStudio" class="writer-studio" hidden>
+  <button id="businessBack" class="writer-back">← वापस MY AI पर</button>
+  <div class="writer-tag">✦ MY AI BUSINESS SYSTEM</div>
+  <h1>AI <span>Business Studio.</span></h1>
+  <p class="writer-subtitle">आपके बिजनेस का AI साथी।</p>
+  <div class="writer-panel">
+    <label for="businessType">क्या बनाना चाहते हैं?</label>
+    <select id="businessType">
+      <option value="कम लागत में घर से शुरू होने वाला बिजनेस प्लान">बिजनेस प्लान</option>
+      <option value="घर बैठे कमाई के वास्तविक तरीके">कमाई के तरीके</option>
+      <option value="मेरे बिजनेस के लिए विज्ञापन">विज्ञापन</option>
+      <option value="नए बिजनेस आइडिया">नए बिजनेस आइडिया</option>
+    </select>
+    <label for="businessInput">अपने बिजनेस के बारे में बताइए</label>
+    <textarea id="businessInput" rows="5" placeholder="जैसे: मैं फोन से कम खर्च में AI बिजनेस शुरू करना चाहता हूँ।"></textarea>
+    <button id="businessGenerate" class="writer-generate">✦ Business Plan बनाएं</button>
+    <p id="businessStatus">आपका Business AI तैयार है।</p>
+    <div id="businessOutput" class="writer-output">आपका जवाब यहाँ दिखाई देगा।</div>
+    <button id="businessSpeak" class="writer-copy">🔊 जवाब सुनें</button>
+    <button id="businessStop" class="writer-copy">⏹️ आवाज़ रोकें</button>
+    <button id="businessCopy" class="writer-copy">▣ जवाब कॉपी करें</button>
+  </div>
+</section>
+
+<section id="writerStudio" class="writer-studio" hidden>
+  <button id="writerBack" class="writer-back">← वापस MY AI पर</button>
+  <div class="writer-tag">✦ MY AI CREATIVE SYSTEM</div>
+  <h1>AI Writer <span>Studio.</span></h1>
+  <p class="writer-subtitle">Your Ideas. Our Intelligence.</p>
+
+  <div class="writer-panel">
+    <label for="writerType">क्या लिखना चाहते हैं?</label>
+    <select id="writerType">
+      <option value="बिजनेस प्लान">Business Plan</option>
+      <option value="YouTube वीडियो स्क्रिप्ट">YouTube Script</option>
+      <option value="ईमेल">Email</option>
+      <option value="आवेदन पत्र">Application</option>
+      <option value="विज्ञापन">Advertisement</option>
+      <option value="सोशल मीडिया पोस्ट">Social Media Post</option>
+      <option value="किसी विषय पर लेख">Article</option>
+    </select>
+
+    <label for="writerPrompt">अपना विषय या निर्देश लिखें</label>
+    <textarea id="writerPrompt" rows="5" placeholder="उदाहरण: मेरे AI बिजनेस के लिए एक शानदार विज्ञापन लिखो..."></textarea>
+
+    <button id="writerGenerate" class="writer-generate">✦ GENERATE WITH AI</button>
+    <p id="writerStatus">आपका AI Writer तैयार है।</p>
+
+    <div id="writerOutput" class="writer-output">आपका तैयार किया हुआ लेख यहाँ दिखाई देगा।</div>
+    <button id="writerCopy" class="writer-copy">▣ COPY CONTENT</button>
+<button id="writerSpeak" class="writer-copy">🔊 मेरा जवाब सुनाओ</button>
+<button id="writerStop" class="writer-copy">⏹️ आवाज़ रोको</button>
+  </div>
+</section>
+
+</main>
+
+<footer>© 2026 MY AI BUSINESS · All Rights Reserved</footer>
+<script src="app.js?v=3"></script>
+<script src="writer.js?v=2"></script>
+<script src="translator.js?v=1"></script>
+<script src="business.js?v=1"></script>
+</body>
+</html>
